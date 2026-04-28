@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* altura da tela */
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 20vh;
+    background-color: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container principal */
+.container {
+    flex: 1;
+    display: flex;
+}
+
+nav {
+    width: 30%;
+    background-color: #444;
+    color: white;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-top {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.nav-top input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.nav-top button {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #666;
+    color: white;
+    transition: 0.2s;
+}
+
+.nav-top button:hover {
+    background-color: #888;
+}
+
+.login-btn {
+    background-color: #222;
+}
+
+.login-btn:hover {
+    background-color: #000;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+
+main {
+    width: 70%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.deck {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding: 60px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.deck::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    border-radius: 8px;
+}
+
+
+.deck span {
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.deck:hover {
+    transform: scale(1.03);
+}
+
+
+footer {
+    height: 10vh;
+    background-color: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
